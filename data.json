@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "title": "Frontend Developer",
+    "type": "Full-Time",
+    "description": "Work with a dynamic team to build responsive and user-friendly web interfaces using React and Tailwind CSS. Collaborate with designers to ensure high-quality UI/UX. Optimize web performance and maintain reusable components.",
+    "location": "Lagos, Nigeria",
+    "salary": "₦300,000 - ₦400,000/month",
+    "company": {
+      "name": "Paystack",
+      "description": "A fast-growing fintech company simplifying online payments for businesses across Africa."
+    },
+    "experienceLevel": "Mid-Level",
+    "skills": [
+      "React",
+      "Tailwind CSS",
+      "JavaScript",
+      "Git"
+    ],
+    "datePosted": "2025-10-18"
+  },
+  {
+    "id": 2,
+    "title": "Backend Engineer",
+    "type": "Hybrid",
+    "description": "Develop and maintain scalable RESTful APIs using Node.js and Express. Work closely with frontend engineers to integrate services. Ensure system reliability, security, and database optimization.",
+    "location": "Remote (Nigeria)",
+    "salary": "₦350,000 - ₦500,000/month",
+    "company": {
+      "name": "Interswitch",
+      "description": "A technology-driven company that connects businesses and consumers through secure electronic payment solutions."
+    },
+    "experienceLevel": "Senior",
+    "skills": [
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "API Design"
+    ],
+    "datePosted": "2025-10-17"
+  },
+  {
+    "id": 3,
+    "title": "UI/UX Designer",
+    "type": "Contract",
+    "description": "Design intuitive user interfaces and engaging experiences for mobile and web applications. Conduct user research and usability testing. Collaborate with developers to bring designs to life.",
+    "location": "Abuja, Nigeria",
+    "salary": "₦250,000 - ₦350,000/month",
+    "company": {
+      "name": "Flutterwave",
+      "description": "A global payment technology company helping businesses expand across borders easily."
+    },
+    "experienceLevel": "Mid-Level",
+    "skills": [
+      "Figma",
+      "User Research",
+      "Prototyping",
+      "UI Design"
+    ],
+    "datePosted": "2025-10-19"
+  },
+  {
+    "id": 4,
+    "title": "Mobile App Developer",
+    "type": "Full-Time",
+    "description": "Build and maintain Android and iOS applications using React Native. Collaborate with designers and backend teams to deliver seamless mobile experiences. Fix bugs and optimize app performance.",
+    "location": "Ibadan, Nigeria",
+    "salary": "₦400,000 - ₦600,000/month",
+    "company": {
+      "name": "Kuda Bank",
+      "description": "A digital bank providing smarter, simpler financial services for Africans."
+    },
+    "experienceLevel": "Mid-Level",
+    "skills": [
+      "React Native",
+      "TypeScript",
+      "REST APIs",
+      "GitHub"
+    ],
+    "datePosted": "2025-10-15"
+  },
+  {
+    "id": 5,
+    "title": "DevOps Engineer",
+    "type": "Full-Time",
+    "description": "Implement CI/CD pipelines and manage cloud infrastructure on AWS. Work with developers to automate deployments and monitor performance. Ensure system reliability and scalability.",
+    "location": "Lagos, Nigeria",
+    "salary": "₦500,000 - ₦700,000/month",
+    "company": {
+      "name": "Andela",
+      "description": "A talent network connecting skilled African developers with global companies."
+    },
+    "experienceLevel": "Senior",
+    "skills": [
+      "AWS",
+      "Docker",
+      "CI/CD",
+      "Linux"
+    ],
+    "datePosted": "2025-10-14"
+  },
+  {
+    "id": 6,
+    "title": "Data Analyst",
+    "type": "Remote",
+    "description": "Collect, clean, and analyze data to provide insights for business decisions. Create dashboards and visual reports using Power BI or Tableau. Work with stakeholders to define data-driven goals.",
+    "location": "Remote (Nigeria)",
+    "salary": "₦300,000 - ₦450,000/month",
+    "company": {
+      "name": "Moniepoint",
+      "description": "A payment infrastructure company powering small businesses across Africa."
+    },
+    "experienceLevel": "Entry-Level",
+    "skills": [
+      "SQL",
+      "Excel",
+      "Power BI",
+      "Python"
+    ],
+    "datePosted": "2025-10-20"
+  },
+  {
+    "id": 7,
+    "title": "Cybersecurity Specialist",
+    "type": "Full-Time",
+    "description": "Monitor, detect, and respond to cybersecurity threats. Conduct regular security audits and vulnerability assessments. Collaborate with IT teams to strengthen defense systems.",
+    "location": "Port Harcourt, Nigeria",
+    "salary": "₦450,000 - ₦600,000/month",
+    "company": {
+      "name": "Access Bank PLC",
+      "description": "A leading financial institution in Africa, committed to innovative digital banking solutions."
+    },
+    "experienceLevel": "Mid-Level",
+    "skills": [
+      "Network Security",
+      "Firewalls",
+      "SIEM Tools",
+      "Risk Assessment"
+    ],
+    "datePosted": "2025-10-16"
+  },
+  {
+    "id": 8,
+    "title": "Product Manager",
+    "type": "Hybrid",
+    "description": "Lead the strategy, roadmap, and execution of new digital products. Work cross-functionally with design, engineering, and marketing teams. Ensure timely product delivery and feature alignment.",
+    "location": "Lagos, Nigeria",
+    "salary": "₦600,000 - ₦800,000/month",
+    "company": {
+      "name": "Opay",
+      "description": "A financial technology company offering digital payment and lifestyle services across Nigeria."
+    },
+    "experienceLevel": "Senior",
+    "skills": [
+      "Agile",
+      "Scrum",
+      "Communication",
+      "Product Strategy"
+    ],
+    "datePosted": "2025-10-12"
+  },
+  {
+    "id": 9,
+    "title": "Technical Support Engineer",
+    "type": "Full-Time",
+    "description": "Provide technical support to clients via email and chat. Diagnose and resolve hardware and software issues. Document solutions and help improve internal troubleshooting guides.",
+    "location": "Enugu, Nigeria",
+    "salary": "₦200,000 - ₦300,000/month",
+    "company": {
+      "name": "TekExperts",
+      "description": "An IT support and software services company providing enterprise-level solutions worldwide."
+    },
+    "experienceLevel": "Entry-Level",
+    "skills": [
+      "Troubleshooting",
+      "Customer Service",
+      "Windows OS",
+      "Networking"
+    ],
+    "datePosted": "2025-10-13"
+  }
+]
